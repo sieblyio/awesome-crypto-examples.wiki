@@ -1,3 +1,10 @@
+## Explanation
+The auth/signature mechanism works using a time window. You’re saying you signed the request at this timestamp. The server will reject the request if it arrives later than “timestamp + recvWindow”, to prevent replay attacks. The recv window allows you to tell the API server how much of a delay you're willing to accept.
+
+If your machine time is out of sync or your network is struggling, you may need more time than the default recv window, but usually it’s better to treat the root cause (sync machine time via something like ntp or fix your internet) than to just keep bumping the recv window to a higher value.
+
+## Actions
+
 Check your system time. 
 
 If in unix, sync it with something like ntp. Windows, something like atomic clock. 
