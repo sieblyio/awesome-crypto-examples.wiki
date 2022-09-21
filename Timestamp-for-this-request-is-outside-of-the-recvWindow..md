@@ -1,3 +1,12 @@
+Different exchanges give different descriptions for this error, some examples:
+```
+Binance: 'Timestamp for this request is outside of the recvWindow'
+
+Bybit:
+ret_code: 10002,
+ret_msg: 'invalid request, please check your timestamp and recv_window param
+```
+
 ## Explanation
 The auth/signature mechanism works using a time window. You’re saying you signed the request at this timestamp. The server will reject the request if it arrives later than “timestamp + recvWindow”, to prevent replay attacks. The recv window allows you to tell the API server how much of a delay you're willing to accept.
 
