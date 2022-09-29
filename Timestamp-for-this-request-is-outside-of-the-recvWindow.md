@@ -8,7 +8,11 @@ ret_msg: 'invalid request, please check your timestamp and recv_window param
 ```
 
 ## Explanation
-The auth/signature mechanism works using a time window. You’re saying you signed the request at this timestamp. The server will reject the request if it arrives later than “timestamp + recvWindow”, to prevent replay attacks. The recv window allows you to tell the API server how much of a delay you're willing to accept.
+The auth/signature mechanism works using a time window. 
+
+You’re telling the exchange that you signed the request at this timestamp. The server will reject the request if it arrives later than “timestamp + recvWindow”, to prevent replay attacks, on the assumption the request took longer than expected to reach the exchange. 
+
+The recv window allows you to tell the API server how much of a delay you're willing to accept. Since this mechanism relies on your machine's clock to get a timestamp, it's important that your machine clock is in sync.
 
 If your machine time is out of sync or your network is struggling, you may need more time than the default recv window, but usually it’s better to treat the root cause (sync machine time via something like ntp or fix your internet) than to just keep bumping the recv window to a higher value.
 
