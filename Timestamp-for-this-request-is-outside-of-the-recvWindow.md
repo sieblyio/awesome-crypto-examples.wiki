@@ -39,5 +39,11 @@ https://ubuntu.com/server/docs/network-ntp
 Open your system preferences, navigate to "Date & Time" (usually under "General") and enable "Set time and date automatically".
 
 ### Windows
-One tool for this is Atomic clock, although I'm sure better/easier options exist. Search around for "set windows time automatically ntp" and there should be some interesting options around.
+- Open the "Run command" window (Windows + R) and go to "timedate.cpl" to access the "Date & Time" settings. 
+- Navigate to the "Internet Time" tab & click "Change settings".
+- Enable "Synchronize with an Internet time server". Optional, use the atomic clock from PTB as the server: "ptbtime1.ptb.de"
+
+More detailed tutorial: https://winbuzzer.com/2020/03/13/windows-10-how-to-sync-time-with-an-atomic-clock-world-time-server-xcxwbt/
+
+
 
