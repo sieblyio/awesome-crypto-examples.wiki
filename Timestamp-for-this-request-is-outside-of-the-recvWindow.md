@@ -18,9 +18,7 @@ If your machine time is out of sync or your network is suffering from slow reque
 
 ## Actions
 
-Check your system time. 
-
-If in unix, sync it with something like ntp. Windows, something like atomic clock. 
+Check your system time. Ideally use a time service like NTP to set your system clock automatically. I cannot be wrong by more than a few seconds or any authenticated requests will fail.
 
 If you’re more than 5 seconds on the wrong time, it’ll break authenticated requests due to the default recv window. You can change the recv window in most connectors, but the real solution is to fix your time first.
 
@@ -32,3 +30,14 @@ I'd suggest to try these, with each further step only a last resort if the previ
 Check that your network connection is stable.
 - If it happens sometimes but not often, or if the above solutions still don't help, you can try increasing the recv window param in the config from the default 5000 ms (5 seconds). However, this should be a last resort since 5 seconds is already quite a gap.
 - If it STILL happens, you can try to "enable_time_sync: true" but that should be a last resort as I've seen this cause more problems than it solves, eventually... I used to have it enabled by default in all my connectors, but I've seen that one slow request can offset it too far and start causing timestamp errors. That's why I'd prefer to keep it disabled.
+
+### Unix
+Use something like NTP to sync your system clock automatically:
+https://ubuntu.com/server/docs/network-ntp
+
+### Mac
+Open your system preferences, navigate to "Date & Time" (usually under "General") and enable "Set time and date automatically".
+
+### Windows
+One tool for this is Atomic clock, although I'm sure better/easier options exist. Search around for "set windows time automatically ntp" and there should be some interesting options around.
+
