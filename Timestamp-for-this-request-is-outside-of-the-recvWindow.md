@@ -36,7 +36,9 @@ Use something like NTP to sync your system clock automatically:
 https://ubuntu.com/server/docs/network-ntp
 
 ### Mac
-Open your system preferences, navigate to "Date & Time" (usually under "General") and enable "Set time and date automatically".
+- Open your system preferences.
+- Navigate to "Date & Time" (usually under "General").
+- Enable "Set time and date automatically".
 
 ### Windows
 - Open the "Run command" window (Windows + R) and go to "timedate.cpl" to access the "Date & Time" settings. 
