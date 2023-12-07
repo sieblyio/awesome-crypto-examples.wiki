@@ -1,6 +1,6 @@
 Different exchanges give different descriptions for this error, some examples:
 ```
-Binance: 'Timestamp for this request is outside of the recvWindow'
+Binance: "Timestamp for this request is outside of the recvWindow" or "Timestamp for this request was 1000ms ahead of the server's time"
 
 Bybit:
 ret_code: 10002,
