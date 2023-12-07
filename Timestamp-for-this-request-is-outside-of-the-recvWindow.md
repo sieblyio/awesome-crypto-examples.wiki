@@ -34,7 +34,7 @@ Check that your network connection is stable.
 ### Unix
 Use something like NTP to sync your system clock automatically:
 - https://ubuntu.com/server/docs/network-ntp
-- https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-20-04
+- https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-20-04#switching-to-ntpd
 
 ### Mac
 - Open your system preferences.
