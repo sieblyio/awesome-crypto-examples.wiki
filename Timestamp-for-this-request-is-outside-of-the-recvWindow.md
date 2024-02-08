@@ -18,11 +18,11 @@ If your machine time is out of sync or your network is suffering from slow reque
 
 ## Actions
 
-Check your system time. Ideally use a time service like NTP to set your system clock automatically. I cannot be wrong by more than a few seconds or any authenticated requests will fail.
+Check your system time. Ideally use a time service like NTP to set your system clock automatically. It cannot be wrong by more than a few seconds or any authenticated requests will fail.
 
 If you’re more than 5 seconds on the wrong time, it’ll break authenticated requests due to the default recv window. You can change the recv window in most connectors, but the real solution is to fix your time first.
 
-I also made this if you want to experiment with your system time vs latency vs server time on bybit spot apis: https://github.com/tiagosiebler/awesome-crypto-examples/blob/master/src/exchanges/bybit/time/log-latency-spot.ts
+I also made this if you want to experiment with your system time vs latency vs server time on Bybit spot APIs: https://github.com/tiagosiebler/awesome-crypto-examples/blob/master/src/exchanges/bybit/time/log-latency-spot.ts
 
 I'd suggest to try these, with each further step only a last resort if the previous step doesn't fix it:
 - Ensure your time is manually in sync (using whatever time update/sync service your machine has - e.g. on macOS you can set time and date automatically).
