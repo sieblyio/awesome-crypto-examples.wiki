@@ -4,7 +4,14 @@ Binance: "Timestamp for this request is outside of the recvWindow" or "Timestamp
 
 Bybit:
 ret_code: 10002,
-ret_msg: 'invalid request, please check your timestamp and recv_window param
+ret_msg: 'invalid request, please check your timestamp and recv_window param'
+
+Bybit V5:
+10002 The request time exceeds the time window range.
+--
+
+
+<br class="Apple-interchange-newline">
 ```
 
 ## Explanation
