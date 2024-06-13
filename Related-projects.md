@@ -2,7 +2,7 @@
 
 Check out my related JavaScript/TypeScript/Node.js projects:
 
-- Try my API & WebSocket SDKs:
+- Try my REST API & WebSocket SDKs:
   - [Bybit-api Node.js SDK](https://www.npmjs.com/package/bybit-api)
   - [Binance Node.js SDK](https://www.npmjs.com/package/binance)
   - [Okx-api Node.js SDK](https://www.npmjs.com/package/okx-api)
