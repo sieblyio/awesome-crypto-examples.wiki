@@ -2,9 +2,13 @@ Different exchanges give different descriptions for this error, some examples:
 ```
 Binance: "Timestamp for this request is outside of the recvWindow" or "Timestamp for this request was 1000ms ahead of the server's time"
 
-Bybit:
-ret_code: 10002,
-ret_msg: 'invalid request, please check your timestamp and recv_window param'
+Bitmart: {"code":30007,"data":{},"message":"Header X-BM-TIMESTAMP range. Timestamp for this request is outside of the recvWindow."}
+
+Bybit: 
+{ 
+  ret_code: 10002,
+  ret_msg: 'invalid request, please check your timestamp and recv_window param'
+}
 
 Bybit V5:
 10002 The request time exceeds the time window range.
