@@ -4,8 +4,8 @@ Check out my related JavaScript/TypeScript/Node.js projects:
 
 - Try my REST API & WebSocket SDKs:
   - [Bybit-api Node.js SDK](https://www.npmjs.com/package/bybit-api)
-  - [Binance Node.js SDK](https://www.npmjs.com/package/binance)
   - [Okx-api Node.js SDK](https://www.npmjs.com/package/okx-api)
+  - [Binance Node.js SDK](https://www.npmjs.com/package/binance)
   - [Gateio-api Node.js SDK](https://www.npmjs.com/package/gateio-api)
   - [Bitget-api Node.js SDK](https://www.npmjs.com/package/bitget-api)
   - [Bitmart-api Node.js SDK](https://www.npmjs.com/package/bitmart-api)
