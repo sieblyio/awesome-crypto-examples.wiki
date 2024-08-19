@@ -36,7 +36,7 @@ In some SDKs, client will be divided in SpotClient or FuturesClient, which means
 
 This SDK is built with typescript and is heavily typed - which means your editor will help you when searching for functions! You can just start typing function or endpoint name or, even better, keywords like _order_, _withdraw_, _deposit_, _position_, _ticker_ etc. You will see dropdown menus with list of functions like this. 
 
-![image](https://gist.github.com/user-attachments/assets/3bc23c6d-7218-4415-9482-dc3a96b6143e)
+![image](https://github.com/user-attachments/assets/4eb9b1ca-6864-4115-96d7-f42056eee83f)
 
 As you can see, typing keyword will most likely give you a solution for what you need! 
 
@@ -63,12 +63,12 @@ Example:
 
 We want to search for **Get Tickers** endpoint. First, we find it in the official docs(in this example, Bybit) and locate the endpoint: 
 
-![image](https://gist.github.com/user-attachments/assets/b1f967d3-8ead-4722-bed2-4baa4251788c)
+![image](https://github.com/user-attachments/assets/f3148a09-e0e5-48de-ae72-19ea6715be25)
 
 Next, we copy the part of the URL `/v5/market/tickers` and go search for it in the client file using Ctrl+F. Note that some functions can have same URL, but different method like `GET`, `POST` or `DELETE`.
 
-![image](https://gist.github.com/user-attachments/assets/2b71cfae-47b8-48f2-9a98-bb9d1d05728f)
+![image](https://github.com/user-attachments/assets/b2c4b1d3-9622-4857-8a97-5ce3ea0be4fd)
 
 In this example, we can see function name is matching the endpoint name. So, we take the function and put it in our code to get the ticker data:
 
-![image](https://gist.github.com/user-attachments/assets/54ebbd32-3b16-4c29-b958-9fbf3baa4cee)
+![image](https://github.com/user-attachments/assets/88f75b94-f032-4bbf-8e22-5820802c902d)
