@@ -1,4 +1,3 @@
-# Official API Docs and SDKs
 
 Here you can find links to official API documentation for each exchange and link to our Node.JS & Javascript/Typescript SDKs. 
 
