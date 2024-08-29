@@ -2,6 +2,10 @@ This guide explains some ways on how to find exact function or functionality for
 
 All of the functions are located in the `src/` folder inside the client file that you want to use. E.g. `SpotClient`, `FuturesClient` - depends on what they refer to. Each function represents one endpoint from the official [API docs](https://github.com/tiagosiebler/awesome-crypto-examples/wiki/Official-API-docs-and-SDKs)
 
+### Endpoints and functions list 
+
+Every SDK will have endpoint map where you can find all functions connected to endpoint URL for quick search. It is located under `docs/endpointFunctionList.md`. This document provides  fastest way to search for function that represents single endpoint.
+
  ### Generic names 
 
 Please note that all of our SDKs have very generic function names and are most often repeated with the same format which you will quickly get used to, no matter which exchange you are working with - thus why it is easy, quick and pain-free for most developers to move to new exchange with our tools!
