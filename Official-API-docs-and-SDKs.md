@@ -53,8 +53,8 @@ Binance has recently moved to new developer portal which serves as official API 
 
 ## Coinbase 
 
-- [Coinbase Node.js SDK](https://www.npmjs.com/package/Coinbase-api)
-- [Coinbase Node.js SDK Github](https://github.com/tiagosiebler/Coinbase-api)
+- [Coinbase Node.js SDK](https://www.npmjs.com/package/coinbase-api)
+- [Coinbase Node.js SDK Github](https://github.com/tiagosiebler/coinbase-api)
 - [Coinbase official API docs](https://docs.cdp.coinbase.com/product-apis/docs/welcome)
 
 ## Bitmart 
