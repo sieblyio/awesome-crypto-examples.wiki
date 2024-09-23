@@ -50,7 +50,11 @@ Binance has recently moved to new developer portal which serves as official API 
 - [Kucoin Node.js SDK Github](https://github.com/tiagosiebler/kucoin-api)
 - [Kucoin official API docs](https://www.kucoin.com/docs/rest/account/basic-info/get-account-summary-info)
 
+## Coinbase 
 
+- [Coinbase Node.js SDK](https://www.npmjs.com/package/Coinbase-api)
+- [Coinbase Node.js SDK Github](https://github.com/tiagosiebler/Coinbase-api)
+- [Coinbase official API docs](https://docs.cdp.coinbase.com/product-apis/docs/welcome)
 
 ## Bitmart 
 
