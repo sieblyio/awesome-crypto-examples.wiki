@@ -7,6 +7,7 @@ Here you can find links to official API documentation for each exchange and link
 - [Bitget](#bitget)
 - [Gate.io](#gateio)
 - [Kucoin](#kucoin)
+- [Coinbase](#coinbase)
 - [Bitmart](#bitmart)
 
 ## Bybit 
