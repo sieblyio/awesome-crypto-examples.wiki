@@ -9,6 +9,7 @@ Have my projects helped you? Share the love, there are many ways you can show yo
   - ETH(ERC20): `0xA3Bda8BecaB4DCdA539Dc16F9C54a592553Be06C` <!-- metamask -->
 - Sign up with my referral links:
   - OKX (receive a 20% fee discount!): https://www.okx.com/join/42013004
+  - Binance (receive a 20% fee discount!): https://accounts.binance.com/register?ref=OKFFGIJJ
   - HyperLiquid (receive a 4% fee discount!): https://app.hyperliquid.xyz/join/SDK
 
 
