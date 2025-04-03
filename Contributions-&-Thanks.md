@@ -11,6 +11,7 @@ Have my projects helped you? Share the love, there are many ways you can show yo
   - OKX (receive a 20% fee discount!): https://www.okx.com/join/42013004
   - Binance (receive a 20% fee discount!): https://accounts.binance.com/register?ref=OKFFGIJJ
   - HyperLiquid (receive a 4% fee discount!): https://app.hyperliquid.xyz/join/SDK
+  - Gate: https://www.gate.io/signup/AVNNU1WK?ref_type=103
 
 
 <!---
