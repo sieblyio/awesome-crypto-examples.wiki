@@ -11,7 +11,7 @@ Have my projects helped you? Share the love, there are many ways you can show yo
   - OKX (receive a 20% fee discount!): https://www.okx.com/join/42013004
   - Binance (receive a 20% fee discount!): https://accounts.binance.com/register?ref=OKFFGIJJ
   - HyperLiquid (receive a 4% fee discount!): https://app.hyperliquid.xyz/join/SDK
-  - Gate: https://www.gate.io/signup/AVNNU1WK?ref_type=103
+  - Gate: https://www.gate.io/signup/NODESDKS?ref_type=103
 
 
 <!---
@@ -20,4 +20,6 @@ old ones:
   - BTC(SegWit): `bc1ql64wr9z3khp2gy7dqlmqw7cp6h0lcusz0zjtls`
   - ETH(ERC20): `0xe0bbbc805e0e83341fadc210d6202f4022e50992`
   - USDT(TRC20): `TA18VUywcNEM9ahh3TTWF3sFpt9rkLnnQa
+  - gate: https://www.gate.io/signup/AVNNU1WK?ref_type=103
+
 -->
