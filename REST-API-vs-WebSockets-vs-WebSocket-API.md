@@ -7,8 +7,8 @@ A REST API is a type of API that allows you to communicate with a server via HTT
 ## Workflow
 
 Usually, each REST API request will go through the full [HTTP request life cycle](https://requestly.com/blog/life-cycle-of-a-http-request/):
-1. DNS Lookup: Resolve the domain to an IP address, via a connection to your DNS (to fetch an A record for that domain). 
-1. TCP handshake: Open a TCP connection to the REST API web server
+1. DNS Lookup: Resolve the domain to an IP address, via a connection to your DNS (to fetch record for that domain). 
+1. TCP handshake: Open a TCP connection to the REST API web server.
 1. TLS handshake: Verify the connection to the server is secure, while asking the server to prove its identity. Read more about it [here](https://medium.com/@alysachan830/tcp-and-tls-handshake-what-happens-from-typing-in-a-url-to-displaying-a-website-part-2-243862438cd9).
 1. Finally, send the HTTP request and wait for the response.
 1. Terminate the request. 
@@ -31,14 +31,14 @@ Originally, most WebSockets provided by crypto exchanges follow the Pub/Sub desi
 
 ### Workflow
 
-The exact workflow might vary per exchange, but most exchanges, this is typically the workflow:
+The exact workflow might vary per exchange, but for most exchanges, this is typically the workflow:
 
 1. DNS Lookup: as above, see explanation above.
 1. TCP handshake: as above, see explanation above. Open a connection to the WebSocket server.
 1. TLS handshake: as above, see explanation above.
 1. WS upgrade/handshake: a small request to upgrade to the WebSocket protocol.
 1. Send messages: e.g. authenticate, send subscription requests to individual topics (e.g. BTCUSDT 1m spot market klines), etc.
-1. Messages will be automatically sent from the WebSocket server to your consumer, as new data becomes available (e.g. order filled, candle closed, balance changed, etc) - depending on the topics you have subscribed to.
+1. Messages will be automatically sent from the WebSocket server to your consumer, as new data becomes available (e.g. order filled, candle closed, balance changed, etc) – depending on the topics you have subscribed to.
 
 While the first steps of the connection life cycle are very similar to the REST API workflow, the core advantage is that once the connection is open & you have subscribed, receiving new data as it becomes available is completely passive. Instead of regularly polling the REST API for new candles, the WebSocket server will send you new candles as soon as they become available. This allows you to follow a reactive design, instead of proactively using rate limits to poll the REST API.
 
@@ -49,7 +49,7 @@ While the first steps of the connection life cycle are very similar to the REST 
 
 ### Drawbacks
 - Temporary disconnection risks. 
-  - WebSockets require an active & healthy connection. Depending on your network conditions as well as server side stability, WebSockets can get disconnected.
+  - WebSockets require an active & healthy connection. Depending on your network conditions as well as server-side stability, WebSockets can get disconnected.
   - It's important to plan for this by:
     - making regular requests (heartbeats) to check that the server is still connected.
     - closing & replacing dead connections, as soon as possible.
@@ -68,7 +68,7 @@ While the first steps of the connection life cycle are very similar to the REST 
   
 ## WebSocket API
 
-All exchanges have started to support a WebSocket API. This is exactly as it sounds. The capabilities of a REST API, via a WebSocket connection. They allow you to connect to the WebSocket server once, authenticate, and then reuse the same connection for all API calls without the added latency of opening new connections and signing each individual request.
+All exchanges have started to support a WebSocket API. This is exactly as it sounds. It has the capabilities of a REST API, via a WebSocket connection. They allow you to connect to the WebSocket server once, authenticate, and then reuse the same connection for all API calls without the added latency of opening new connections and signing each individual request.
 
 ### Workflow
 
@@ -78,11 +78,11 @@ The exact workflow might vary per exchange, as with the pub/sub WebSockets, but 
 1. TCP handshake: as above.
 1. TLS handshake: as above.
 1. WS upgrade/handshake: as above.
-1. Send requests: as above, although you can also send other commands supported by the exchange's WebSocket API, such as submitting new order, checking your balance, etc. Exact functionality varies per exchange.
-1. Receive responses: responses to individual requests are sent from the server to the client on the same connection. Usually this includes enough information to identify which request the reply is connected to.
+1. Send requests: as above, although you can also send other commands supported by the exchange's WebSocket API, such as submitting a new order, checking your balance, etc. Exact functionality varies per exchange.
+1. Receive responses: responses to individual requests are sent from the server to the client on the same connection. Usually, this includes enough information to identify which request the reply is connected to.
 
 ### Benefits
-- Lower latency for all API calls, since you only follow the "new connection" life cycle once. With some exchanges, you also only have to authenticate once - so you benefit from even lower request latency due to the avoided request sign with every command.
+- Lower latency for all API calls, since you only follow the "new connection" life cycle once. With some exchanges, you also only have to authenticate once – so you benefit from even lower request latency due to the avoided request sign with every command.
 
 ### Drawbacks
 - Temporary disconnection risk, as above.
@@ -98,7 +98,7 @@ The exact workflow might vary per exchange, as with the pub/sub WebSockets, but 
     - As above, this is automatically handled for you, if you're using any of my [Node.js/TypeScript/JavaScript SDKs](https://github.com/tiagosiebler/awesome-crypto-examples/wiki/Related-projects#related-projects).
   - Since all API requests/responses are sent on one shared WebSocket connection, there is additional complexity in recognising which responses are for which request.
     - If you're using any of my [Node.js/TypeScript/JavaScript SDKs](https://github.com/tiagosiebler/awesome-crypto-examples/wiki/Related-projects#related-projects), this is handled for you automatically.
-    - With the WS API integration of my SDKs, you can communicate with the WebSocket API in a RESTful way - each request returns a promise, so you can simply await a request and it will resolve (or throw) once a reply is received.
+    - With the WS API integration of my SDKs, you can communicate with the WebSocket API in a RESTful way – each request returns a promise, so you can simply await a request and it will resolve (or throw) once a reply is received.
     - For more information refer to the integration with Bybit's WebSocket API in Node.js/TypeScript/JavaScript: https://github.com/tiagosiebler/bybit-api?tab=readme-ov-file#websocket-api---sending-orders-via-websockets
     
     
