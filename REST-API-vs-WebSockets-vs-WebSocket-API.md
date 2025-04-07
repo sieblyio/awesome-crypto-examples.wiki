@@ -7,7 +7,7 @@ A REST API is a type of API that allows you to communicate with a server via HTT
 ## Workflow
 
 Usually, each REST API request will go through the full [HTTP request life cycle](https://requestly.com/blog/life-cycle-of-a-http-request/):
-1. DNS Lookup: Resolve the domain to an IP address, via a connection to your DNS (to fetch record for that domain). 
+1. DNS Lookup: Resolve the domain to an IP address, via a connection to your DNS (to fetch a record for that domain). 
 1. TCP handshake: Open a TCP connection to the REST API web server.
 1. TLS handshake: Verify the connection to the server is secure, while asking the server to prove its identity. Read more about it [here](https://medium.com/@alysachan830/tcp-and-tls-handshake-what-happens-from-typing-in-a-url-to-displaying-a-website-part-2-243862438cd9).
 1. Finally, send the HTTP request and wait for the response.
