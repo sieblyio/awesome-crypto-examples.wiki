@@ -116,7 +116,7 @@ You may still need to use the REST API (or the WS API) to query for any data you
 While it may seem WebSockets have a number of drawbacks (due to the added complexity of maintaining an active connection & handling asynchronous workflows), with the right tools, a lot of this is handled for you automatically.
 
 For subscribing to updates on the market or your account, use the available WebSockets and let the information flow to you. Example for Bybit:
-https://github.com/tiagosiebler/bybit-api?tab=readme-ov-file#websocket-subscriptions---consuming-events
+https://github.com/tiagosiebler/accountstate/blob/master/examples/bybit-futures.ts#L137-L159
 
 For the WebSocket API, use the promise-driven approach supported by my Node.js/TypeScript/JavaScript SDKs. The complexity is handled for you, and you can simply call a function and await the result, very much like working with a REST API. Your system does not need to care that a WebSocket is involved. Example for Bybit:
 https://github.com/tiagosiebler/bybit-api?tab=readme-ov-file#websocket-api---sending-orders-via-websockets
