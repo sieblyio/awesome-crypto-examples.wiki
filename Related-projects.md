@@ -1,6 +1,6 @@
 ## Related Projects
 
-Check out my related JavaScript/TypeScript/Node.js projects:
+Check out our JavaScript/TypeScript/Node.js SDKs & Projects:
 
 - Try our REST API & WebSocket SDKs published on npmjs:
   - [Bybit Node.js SDK: bybit-api](https://www.npmjs.com/package/bybit-api)
