@@ -1,0 +1,10 @@
+Refer to the following quickstart guides for an introduction on trading on any of these centralised cryptocurrency exchanges using the leading & up to date JavaScript, Node.js & TypeScript SDKs
+- Binance JavaScript quickstart guide (https://siebly.io/sdk/binance/javascript#quickstart)
+- Bybit JavaScript quickstart guide (https://siebly.io/sdk/bybit/javascript#quickstart)
+- OKX JavaScript quickstart guide (https://siebly.io/sdk/okx/javascript#quickstart)
+- Gate JavaScript quickstart guide (https://siebly.io/sdk/gate/javascript#quickstart)
+- Bitget JavaScript quickstart guide (https://siebly.io/sdk/bitget/javascript#quickstart)
+- KuCoin JavaScript quickstart guide (https://siebly.io/sdk/kucoin/javascript#quickstart)
+- Coinbase JavaScript quickstart guide (https://siebly.io/sdk/coinbase/javascript#quickstart)
+- Kraken JavaScript quickstart guide (https://siebly.io/sdk/kraken/javascript#quickstart)
+- BitMart JavaScript quickstart guide (https://siebly.io/sdk/bitmart/javascript#quickstart)
