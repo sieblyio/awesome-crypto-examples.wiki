@@ -12,6 +12,7 @@ Have my projects helped you? Share the love, there are many ways you can show yo
   - Binance (receive a 20% fee discount!): https://accounts.binance.com/register?ref=OKFFGIJJ
   - HyperLiquid (receive a 4% fee discount!): https://app.hyperliquid.xyz/join/SIEBLY
   - Gate: https://www.gate.io/signup/NODESDKS?ref_type=103
+  - Kucoin (receive a 10% fee discount!): https://www.kucoin.com/r/rf/CXEEUWJ3
 
 
 <!---
